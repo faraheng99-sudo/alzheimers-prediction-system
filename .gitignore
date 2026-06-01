@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Models
+*.h5
+*.keras
+
+# Jupyter
+.ipynb_checkpoints/
